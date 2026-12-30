@@ -21,7 +21,7 @@ defer or alias.
 - **handoff** (plumb-line): the skill-to-skill baton pass
   (method → bootstrap → audit → remediate). About *flow inside one
   plugin*; never crosses a plugin boundary.
-- **spine** (plumb-line, internal): null-result expressibility — "we
+- **spine** (plumb-line, internal): null results count — "we
   found nothing" must be a first-class, shippable outcome. Unrelated to
   the recursive-spine plugin, which is named for a different spine
   (the one that holds the work upright). Yes, we noticed. No, neither
